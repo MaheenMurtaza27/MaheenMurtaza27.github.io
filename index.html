@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utlists.css">
+    <script src="https://kit.fontawesome.com/c3171e834c.js" crossorigin="anonymous"></script>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="head-section layout">
+            <div class="nav-bar flex space-between align-center">
+                <div class="logo uppercase f-w-700 letter-spacing2"><span>Maheen</span> Murtaza</div>
+                <div class="nav-links">
+                    <ul class="flex f-w-600">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#about-me">About Me</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#contact-me">Contact Me</a></li>
+                    </ul>
+                </div>
+                
+                <button class="btn hire-me-btn">Hire Me</button>
+                <input type="checkbox" name="checkbox" id="click">
+                <label for="click" class="menu-btn" id="menu">
+                    <i class="fa-solid fa-bars"></i>
+                </label>
+            </div>
+            
+            <div class="content flex align-center">
+                <div class="left flex2" data-aos="fade-right" data-aos-duration="1000">
+                    <h4 class="uppercase letter-spacing2">Welcome to my world</h4>
+                    <h2 class="my-t-10 uppercase letter-spacing2 f-w-700">Hi, I'm <span>Maheen Murtaza</span></h2>
+                    
+                    <h3 class="my-t-10 f-w-600" style="font-size: 22px; color: var(--primary-color);">
+                        I am a <span id="typing-text" style="color: var(--accent-color);"></span>
+                    </h3>
+                    
+                    <p class="my-t-10" style="font-family: 'Poppins', sans-serif; line-height: 1.6; color: #ccc; font-size: 14px;">
+                        Hi, I'm a Front-End Developer with experience in HTML, CSS, JavaScript, and React.js. I build responsive, modern, and user-friendly websites with clean code and attention to detail. My goal is to deliver high-quality work and ensure client satisfaction through reliable communication and timely delivery.
+                    </p>
+                    
+                    <div class="flex" style="gap: 15px;">
+                        <a href="https://github.com/MaheenMurtaza27" target="_blank" class="btn btn2 my-t-20 flex align-center justify-center" style="background: transparent; border: 2px solid var(--red-color); color: #fff; width: 160px; height: 42px; display: inline-flex;">
+                            View GitHub <i class="fa-brands fa-github" style="margin-left: 8px;"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="right flex3" data-aos="fade-left" data-aos-duration="1000">
+                    <img src="Assets/Gemini_Generated_Image_52snqv52snqv52sn (1).png" style="max-width: 55%; margin-left: 20%;">
+                    <div class="color-box"></div>    
+                </div>
+            </div>
+        </div>
+    </header>        
+
+    <section id="about-me" class="about-me-sec">
+        <div class="about-sec layout">
+            <h3 class="uppercase pd-t-30 text-center" data-aos="fade-up">About Me</h3>
+            <hr class="w55 my-t-10" data-aos="fade-up">
+
+            <div class="about-content flex justify-center align-center">
+                <div class="left flex2" data-aos="fade-right" data-aos-duration="800">
+                    <h2 class="uppercase letter-spacing2">Front-End Developer</h2>
+                    <p class="my-t-10">I build modern, responsive websites that blend clean design with powerful functionality. Focused on performance and user experience, I turn ideas into seamless digital products. Always learning, always improving, driven to create work that stands out.</p>
+
+                    <ul style="margin-top: 15px; display: grid; grid-template-columns: 1fr; gap: 10px; font-weight: 600;">
+                        <li><i class="fa-solid fa-square-check" style="color: var(--red-color); margin-right: 5px;"></i> HTML5 & CSS3</li>
+                        <li><i class="fa-solid fa-square-check" style="color: var(--red-color); margin-right: 5px;"></i> JavaScript (ES6+)</li>
+                        <li><i class="fa-solid fa-square-check" style="color: var(--red-color); margin-right: 5px;"></i> React.js</li>
+                        <li><i class="fa-solid fa-square-check" style="color: var(--red-color); margin-right: 5px;"></i> Tailwind CSS</li>
+                        <li><i class="fa-solid fa-square-check" style="color: var(--red-color); margin-right: 5px;"></i> Bootstrap</li>
+                    </ul>
+
+                    <button class="btn my-t-20">Hire Me</button>
+                </div>
+                <div class="right flex3 text-center" data-aos="zoom-in" data-aos-duration="800">
+                    <img src="Assets/Gemini_Generated_Image_t4uwzkt4uwzkt4uw (1).png" style="border-radius: 12px; border: 3px solid var; max-width: 80%; transform: none; display: inline-block;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-sec" style="height: auto; padding-bottom: 60px; overflow: hidden;">
+        <div class="portfolio layout">
+            <h3 class="uppercase text-center pd-30" data-aos="fade-up">Portfolio</h3>
+            <div class="portolio-parent flex space-between align-center text-center wrap">
+                
+                <div class="portfolio-child" style="width: 48%; min-width: 300px; background: #121620; color: #fff; text-align: left;" data-aos="fade-right" data-aos-duration="900">
+                    <div style="position: relative;">
+                        <img src="Assets/Netflix.jpg" alt="Netflix Project View" style="width: 100%; height: auto; object-fit: cover;">
+                        <span style="position: absolute; top: 15px; right: 15px; background: var(--red-color); color: white; padding: 4px 10px; font-size: 11px; font-family: monospace; border-radius: 10px;">HTML & CSS</span>
+                    </div>
+                    <div style="padding: 20px;">
+                        <h3 style="font-size: 18px; margin-bottom: 8px; color: #fff;">Netflix Landing Page Clone</h3>
+                        <p style="color: #999; font-size: 13px; line-height: 1.5; margin-bottom: 15px; height: auto;">A pixel-perfect clone of the Netflix landing platform interface. Built with focus on grids, customized absolute forms, background layered structures, and design accuracy.</p>
+                        <div class="flex space-between align-center">
+                            <a href="#" style="color: var(--red-color); font-weight: bold; font-size: 14px;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/MaheenMurtaza27" target="_blank" style="color: #aaa; font-weight: bold; font-size: 14px;"><i class="fa-brands fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-child" style="width: 48%; min-width: 300px; background: #121620; color: #fff; text-align: left;" data-aos="fade-left" data-aos-duration="900">
+                    <div style="position: relative;">
+                        <img src="Assets/Amazon.jpg" alt="Amazon Project View" style="width: 100%; height: auto; object-fit: cover;">
+                        <span style="position: absolute; top: 15px; right: 15px; background: var(--red-color); color: white; padding: 4px 10px; font-size: 11px; font-family: monospace; border-radius: 10px;">React & JS</span>
+                    </div>
+                    <div style="padding: 20px;">
+                        <h3 style="font-size: 18px; margin-bottom: 8px; color: #fff;">Amazon E-Commerce Clone</h3>
+                        <p style="color: #999; font-size: 13px; line-height: 1.5; margin-bottom: 15px; height: auto;">Full UI representation of the massive retailer dashboard grid systems. Features structured top tracking items, category navigation panels, and fluid structural columns.</p>
+                        <div class="flex space-between align-center">
+                            <a href="#" style="color: var(--red-color); font-weight: bold; font-size: 14px;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/MaheenMurtaza27" target="_blank" style="color: #aaa; font-weight: bold; font-size: 14px;"><i class="fa-brands fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience-sec">
+        <div class="experience layout" data-aos="zoom-in" data-aos-duration="800">
+            <h3 class="uppercase pd-30 text-center">Experience</h3>
+            <div class="experience-details flex space-between text-center">
+                <div class="col">
+                    <div class="flex justify-center align-center" style="gap: 2px;">
+                        <h3 class="counter" data-target="10" style="display: inline-block;">0</h3><h3 style="color: var(--accent-color);">+</h3>
+                    </div>
+                    <p>Complete Website</p>
+                </div>
+                <div class="col">
+                    <h3 class="counter" data-target="50">0</h3>
+                    <p>Landing Page</p>
+                </div>
+                <div class="col">
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Client</p>
+                </div>
+                <div class="col">
+                    <div class="flex justify-center align-center" style="gap: 2px;">
+                        <h3 class="counter" data-target="500" style="display: inline-block;">0</h3><h3 style="color: var(--accent-color);">+</h3>
+                    </div>
+                    <p>Youtube Videos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-me" class="contact-us-sec">
+        <div class="contact-us layout" data-aos="fade-up" data-aos-duration="800">
+            <h3 class="text-center uppercase pd-30">Contact Me</h3>
+            <div class="contact-details flex space-between align-center">
+                <div class="left-sec">
+                    <h5>Main Branch</h5>
+                    <p>The MIT <br> Main Auto Bhan Road, <br>Hyderabad, Sindh</p>
+                </div>
+                <div class="center-sec">
+                    <h5>Contact No.</h5>
+                    <p>Mobile No. +92 336 8244951</p>
+                    <h5>Email Id</h5>
+                    <p>maheensiyal27@gmail.com</p>
+                </div>
+                <div class="right-sec text-center">
+                    <form action="">
+                        Email : <input type="email" id="email-id"> <br>
+                        <button class="btn btn2">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-sec layout text-center">
+            <p>2026 &copy; Maheen Murtaza | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        // Initialize AOS animations configuration engine
+        AOS.init({
+            once: true,
+        });
+
+        // Initialize autotyping engine sequence parameters
+        var typed = new Typed('#typing-text', {
+            strings: ['Front-End Developer.', 'React Specialist.', 'Responsive Web Architect.', 'Clean Code Developer.'],
+            typeSpeed: 60,
+            backSpeed: 40,
+            loop: true
+        });
+
+        // AUTOMATIC COUNTER RUN LOGIC
+        const counters = document.querySelectorAll('.counter');
+        const speed = 80; // Speed scaling variable
+
+        const runCounter = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = Math.ceil(target / speed);
+
+                    if (count < target) {
+                        counter.innerText = count + inc > target ? target : count + inc;
+                        setTimeout(updateCount, 25);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+        };
+
+        // Trigger execution smoothly upon viewport entry via IntersectionObserver API
+        const sectionObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    runCounter();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.3 });
+
+        sectionObserver.observe(document.getElementById('experience'));
+    </script>
+</body>   
+</html>
